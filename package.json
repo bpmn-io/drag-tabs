@@ -62,7 +62,7 @@
     "webpack": "^5.105.1"
   },
   "dependencies": {
-    "min-dash": "^5.0.0",
+    "min-dash": "^5.1.0",
     "min-dom": "^5.2.0",
     "mitt": "^3.0.1"
   }
