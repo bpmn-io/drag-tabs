@@ -59,7 +59,7 @@
     "puppeteer": "^24.37.2",
     "sinon": "^7.2.3",
     "sinon-chai": "^3.3.0",
-    "webpack": "^5.105.1"
+    "webpack": "^5.113.0"
   },
   "dependencies": {
     "min-dash": "^5.1.0",
