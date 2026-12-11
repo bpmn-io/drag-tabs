@@ -1,3 +1,5 @@
+import { expect } from 'chai';
+
 import dragTabs from 'drag-tabs';
 
 import {
